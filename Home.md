@@ -2,10 +2,17 @@
 
 # 目录
 ## 机器学习
-1. [EM算法](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
+1. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
 2. [频率派与贝叶斯派](https://github.com/zrj19931211/zrj19931211.github.io/wiki/频率派与贝叶斯派)
 3. PCA与SVD
+4. 条件随机场
+5. 
 
 ## 深度学习
-1. 人脸识别
-2. 人像分割
+1. CNN网络
+2. Loss Function
+3. CNN可视化
+4. GAN
+5. Reinforcement Learning
+6. 人脸识别
+7. 人像分割
