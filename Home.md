@@ -4,7 +4,7 @@
 ## 机器学习
 1. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
 2. [频率派与贝叶斯派](https://github.com/zrj19931211/zrj19931211.github.io/wiki/频率派与贝叶斯派)
-3. PCA与SVD
+3. [PCA与SVD](https://github.com/zrj19931211/zrj19931211.github.io/wiki/PCA与SVD)
 4. 条件随机场
 5. 
 
