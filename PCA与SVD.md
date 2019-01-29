@@ -12,7 +12,7 @@
 ***
 
 ### 关于方阵分解
-对于方阵A，如果能找到一组互不共线的特征向量组成Q，那么有<img src="http://chart.googleapis.com/chart?cht=tx&chl=AQ=Q{\sum}">，即<img src="http://chart.googleapis.com/chart?cht=tx&chl=A=Q{\sum}Q^{-1}">
+对于方阵A，如果能找到一组互不共线的特征向量组成Q，那么有<img src="http://chart.googleapis.com/chart?cht=tx&chl=AQ=Q\sum{}">，即<img src="http://chart.googleapis.com/chart?cht=tx&chl=A=Q\sum{}Q^{-1}">
 
 > 备忘：对于方阵，不共线=满秩=可逆
 
@@ -23,4 +23,6 @@ _答：方阵分解，意味着要复原，要用分解后的特征向量跟特�
 
 ***
 ### 关于SVD
-以上分解方法只能用于方阵，对于矩阵A，应该...
+以上分解方法只能用于方阵，对于矩阵A，可以构造对称方阵<img src="http://chart.googleapis.com/chart?cht=tx&chl=A^{T}A">，并有<img src="http://chart.googleapis.com/chart?cht=tx&chl=(A^{T}A)v={\lambda}v">，所以有<img src="http://chart.googleapis.com/chart?cht=tx&chl=A=U\sum{}V^{T}">
+
+（其中的原理以后分解。）
