@@ -6,7 +6,7 @@
 2. [PCA与SVD](https://github.com/zrj19931211/zrj19931211.github.io/wiki/PCA与SVD)
 3. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
 4. 条件随机场
-5. 
+5. 受限波兹曼机
 
 ## 深度学习
 1. CNN网络
