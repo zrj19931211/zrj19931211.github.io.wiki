@@ -10,13 +10,14 @@
 
 ## 深度学习
 1. CNN网络
-2. Loss Function
-3. CNN可视化
-4. GAN
-5. Reinforcement Learning
-6. 人脸识别
-7. 人像分割
-8. 
+2. Batch Normalization
+3. Loss Function
+4. CNN可视化
+5. GAN
+6. Reinforcement Learning
+7. 人脸识别
+8. 人像分割
+9. 
 
 ## 图像处理
 1. 颜色空间
