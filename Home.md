@@ -17,7 +17,7 @@
 5. GAN
 6. Reinforcement Learning
 7. 人脸识别
-8. 人像分割
+8. [人像分割](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人像分割)
 9. 
 
 ## 图像处理
