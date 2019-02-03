@@ -11,7 +11,7 @@
 
 ## 深度学习
 1. CNN网络
-2. Batch Normalization
+2. [Batch Normalization](https://github.com/zrj19931211/zrj19931211.github.io/wiki/Batch Normalization)
 3. Loss Function
 4. CNN可视化
 5. GAN
