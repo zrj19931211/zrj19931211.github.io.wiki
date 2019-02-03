@@ -16,11 +16,14 @@
 4. CNN可视化
 5. GAN
 6. Reinforcement Learning
-7. 人脸识别
-8. [人像分割](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人像分割)
-9. 
+7. Structured Learning
+8. 
 
 ## 图像处理
 1. 颜色空间
 2. 颜色梯度
 3. 
+
+## 实战
+1. 人脸识别
+2. [人像分割](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人像分割)
