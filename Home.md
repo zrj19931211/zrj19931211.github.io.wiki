@@ -8,11 +8,12 @@
 ## 机器学习
 1. [频率派与贝叶斯派](https://github.com/zrj19931211/zrj19931211.github.io/wiki/频率派与贝叶斯派)
 2. [PCA与SVD](https://github.com/zrj19931211/zrj19931211.github.io/wiki/PCA与SVD)
-3. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
-4. 条件随机场
-5. 受限波兹曼机
-6. XGBoost
-7. 概率图模型概述
+3. [Structured Learning](https://github.com/zrj19931211/zrj19931211.github.io/wiki/Structured-Learning)
+4. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
+5. 条件随机场
+6. 受限波兹曼机
+7. XGBoost
+8. 概率图模型概述
 
 ## 深度学习
 1. CNN网络
@@ -21,8 +22,7 @@
 4. CNN可视化
 5. GAN
 6. Reinforcement Learning
-7. Structured Learning
-8. 
+7. 
 
 ## 图像处理
 1. 颜色空间
