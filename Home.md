@@ -2,7 +2,7 @@
 
 # 目录
 ## 项目
-1. 人脸识别
+1. [人脸识别](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人脸识别)
 2. [人像分割](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人像分割)
 
 ## 机器学习
