@@ -9,7 +9,7 @@
 
 ## 机器学习
 1. [频率派与贝叶斯派](https://github.com/zrj19931211/zrj19931211.github.io/wiki/频率派与贝叶斯派)
-2. [PCA与SVD](https://github.com/zrj19931211/zrj19931211.github.io/wiki/PCA与SVD)
+2. [方阵分解、SVD、PCA](https://github.com/zrj19931211/zrj19931211.github.io/wiki/方阵分解、SVD、PCA)
 3. [Structured Learning](https://github.com/zrj19931211/zrj19931211.github.io/wiki/Structured-Learning)
 4. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
 5. 条件随机场
