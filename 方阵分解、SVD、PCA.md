@@ -40,7 +40,7 @@
 
 <img src="http://chart.googleapis.com/chart?cht=tx&chl=A=\sum_{i}^{k}\sigma_{i}u_{i}v_{i}^T">
 
-个人理解：因为v和u都是单位向量，因此<img src="http://chart.googleapis.com/chart?cht=tx&chl=u_{i}v_{i}^T">得到的矩阵L2范数也是1，那么不难联想<img src="http://chart.googleapis.com/chart?cht=tx&chl=\sigma_{i}">越大，这个项<img src="http://chart.googleapis.com/chart?cht=tx&chl=\sigma_{i}u_{i}v_{i}^T">越重要。
+个人理解：因为v和u都是单位向量，因此<img src="http://chart.googleapis.com/chart?cht=tx&chl=u_{i}v_{i}^T">得到的矩阵F范数（L2范数）也是1，那么不难联想<img src="http://chart.googleapis.com/chart?cht=tx&chl=\sigma_{i}">越大，这个项<img src="http://chart.googleapis.com/chart?cht=tx&chl=\sigma_{i}u_{i}v_{i}^T">越重要。
 
 
 ***
