@@ -1,5 +1,4 @@
-> 由于不会弄github pages，所以先拿github wiki当做博客。
-> 该博客用于记录学习、工作的所想所得
+> 由于不会弄github pages，所以先拿github wiki当做博客。该博客暂时用于记录学习、工作的所想所得。
 
 [](注释...)
 
