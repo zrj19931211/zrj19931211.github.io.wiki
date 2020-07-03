@@ -1,4 +1,4 @@
-> 由于github pages过于繁琐，所以先拿github wiki当做博客。
+> 由于不会弄github pages，所以先拿github wiki当做博客。
 
 [](注释...)
 
