@@ -1,21 +1,22 @@
 > 由于github pages过于繁琐，所以先拿github wiki当做博客。
 
-# 目录
-## 项目
-1. 人脸识别[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人脸识别)
-2. [人像分割](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人像分割)
-
 [](注释...)
+
+# 目录
+## 数学基础
+1. [概率论相关](https://github.com/zrj19931211/zrj19931211.github.io/wiki/概率论相关)
+2. [线性代数相关](https://github.com/zrj19931211/zrj19931211.github.io/wiki/线性代数相关)
+
+
 
 ## 机器学习
 1. [频率派与贝叶斯派](https://github.com/zrj19931211/zrj19931211.github.io/wiki/频率派与贝叶斯派)
-2. [线性代数相关](https://github.com/zrj19931211/zrj19931211.github.io/wiki/线性代数相关)
-3. [Structured Learning](https://github.com/zrj19931211/zrj19931211.github.io/wiki/Structured-Learning)
-4. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
-5. 条件随机场
-6. 受限波兹曼机
-7. XGBoost
-8. 概率图模型概述
+2. [Structured Learning](https://github.com/zrj19931211/zrj19931211.github.io/wiki/Structured-Learning)
+3. EM算法[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/EM算法)
+4. 条件随机场
+5. 受限波兹曼机
+6. XGBoost
+7. 概率图模型概述
 
 ## 深度学习
 1. CNN网络
@@ -24,9 +25,12 @@
 4. CNN可视化
 5. GAN
 6. Reinforcement Learning
-7. 
 
 ## 图像处理
 1. 颜色空间
 2. 颜色梯度
 3. SIFT/HOG
+
+## 项目
+1. 人脸识别[](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人脸识别)
+2. [人像分割](https://github.com/zrj19931211/zrj19931211.github.io/wiki/人像分割)
